@@ -1,5 +1,16 @@
 ![Awesome Terminal](banner.png)
 
+Terminal 4 Life
+-----------------------------------------------------------------------------------------
+Ever since I was introduced to the command line and bash scripting, I was deeply
+fascinated to not use a *Graphical User Interface* (GUI) anymore. As time passed I
+realized that I wanted to do everything in the terminal, even if it seems impractical
+upon first sight. That is when I wondered if it is possible to use the command line for
+everyday computing tasks, from web browsing to messaging and even watching videos.
+This collection of tools I stumbled upon is dedicated to explore the Unix/Linux terminal,
+discover new functionality and some insurmountable obstacles. You will be surprised by
+what is possible and what is not in the TUI.
+
 Description
 -----------------------------------------------------------------------------------------
 This repository contains a collection of command-line applications, shell scripts, and
