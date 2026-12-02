@@ -1,5 +1,20 @@
 # ytfzf
 
+YTFZF is as a shell script to search, download and play YouTube videos
+
+installation:
+`curl -sL "https://raw.githubusercontent.com/pystardust/ytfzf/master/ytfzf" | sudo tee /usr/local/bin/ytfzf >/dev/null && sudo chmod 755 /usr/local/bin/ytfzf`
+and then follow the dependecies that shall be installed
+
+useful websites:
+https://github.com/pystardust/ytfzf
+https://github.com/yt-dlp/yt-dlp#installation
+https://github.com/pystardust/ytfzf/blob/master/docs/INSTALL.md/#Dependencies
+https://www.linuxuprising.com/2021/03/ytfzf-search-with-thumbnails-and-play.html
+
+usage:
+`ytfzf <search_term>`
+
 # youtube-dl
 
 - this command line tool makes it possible to easily download YouTube videos from the terminal and it allows downloading them in several available video or audio formats such as .opus, .mp4 etc., moreover one can choose the quality of the video that shall be downloaded
