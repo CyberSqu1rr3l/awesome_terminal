@@ -14,3 +14,11 @@
 # mps-youtube
 
 https://github.com/mps-youtube/mps-youtube
+
+# ytsm
+
+https://github.com/chibicitiberiu/ytsm
+
+# yt-dlp config
+
+https://github.com/dmn001/youtube_channel_archiver
